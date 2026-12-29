@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════
-# Sentinel Dispatch Emergency AI — Dockerfile
+# Sentinel Dispatch AI — Dockerfile
 # ═══════════════════════════════════════════════════════════
 # Builds a containerized desktop GUI environment accessible
 # via noVNC at http://localhost:6080
@@ -8,7 +8,7 @@
 FROM python:3.14-slim
 
 LABEL maintainer="Team EmargeX"
-LABEL description="Sentinel Dispatch Emergency AI — Containerized Desktop GUI"
+LABEL description="Sentinel Dispatch AI — Containerized Desktop GUI"
 
 # ── Prevent interactive prompts during apt-get ─────────────
 ENV DEBIAN_FRONTEND=noninteractive

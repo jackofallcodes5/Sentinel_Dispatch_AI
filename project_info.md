@@ -1,8 +1,8 @@
-# Emergency Call Autonomous Dispatch System (Tkinter Desktop)
+# Sentinel Dispatch AI (Tkinter Desktop)
 
 ## Overview
 
-The **Emergency Call Autonomous Dispatch System** is a real-time speech analytics and transcription pipeline designed to act as an autonomous dispatch agent for emergency calls. It captures live audio, performs real-time speech-to-text (ASR) alongside speaker diarization, automatically analyzes the transcription context using Google's Gemini LLMs to make emergency dispatch decisions, and visually plots the incident on an interactive desktop application.
+**Sentinel Dispatch AI** is a real-time speech analytics and transcription pipeline designed to act as an AI-assisted dispatch console for emergency calls. It captures live audio, performs real-time speech-to-text (ASR) alongside speaker diarization, automatically analyzes the transcription context using Google's Gemini LLMs to make emergency dispatch decisions, and visually plots the incident on an interactive desktop application.
 
 ## Key Features
 

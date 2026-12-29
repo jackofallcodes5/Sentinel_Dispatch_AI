@@ -1,6 +1,6 @@
-# Running Sentinel Dispatch in Docker
+# Running Sentinel Dispatch AI in Docker
 
-This guide explains how to build and run the **Sentinel Dispatch Emergency AI** desktop application inside a Docker container. The GUI is rendered inside the container and streamed to your browser via **noVNC** — no extra software needed on your machine.
+This guide explains how to build and run the **Sentinel Dispatch AI** desktop application inside a Docker container. The GUI is rendered inside the container and streamed to your browser via **noVNC** — no extra software needed on your machine.
 
 ---
 
@@ -65,7 +65,7 @@ Then open your browser and go to:
 
 ### 👉 **http://localhost:6080/vnc.html?autoconnect=true**
 
-You should see the Sentinel Dispatch Emergency AI desktop window.
+You should see the Sentinel Dispatch AI desktop window.
 
 ---
 
@@ -83,13 +83,13 @@ You should see output like:
 
 ```
 ══════════════════════════════════════════════════════
-  Sentinel Dispatch Emergency AI — Docker Runtime
+  Sentinel Dispatch AI — Docker Runtime
 ══════════════════════════════════════════════════════
 [1/5] Starting Xvfb virtual display (1600x1024x24)...
 [2/5] Starting Fluxbox window manager...
 [3/5] Starting x11vnc on port 5900...
 [4/5] Starting noVNC web interface on port 6080...
-[5/5] Launching Sentinel Dispatch GUI...
+[5/5] Launching Sentinel Dispatch AI GUI...
   ✓ Ready! Open your browser:
     http://localhost:6080/vnc.html?autoconnect=true
 ```
